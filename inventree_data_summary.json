@@ -2,13 +2,13 @@
   "metadata": {
     "metadata": true,
     "comment": "This file contains a dump of the InvenTree database",
-    "exported_at": "2026-11-26T20:51:15.796613",
-    "exported_at_utc": "2026-11-26T20:51:15.796625+00:00",
+    "exported_at": "2026-12-24T05:42:56.128794",
+    "exported_at_utc": "2026-12-24T05:42:56.128807+00:00",
     "source_version": "1.8.0 dev",
-    "api_version": 584,
-    "django_version": "5.2.19",
+    "api_version": 608,
+    "django_version": "5.2.20",
     "python_version": "3.12.13",
-    "source_commit": "a7a0109",
+    "source_commit": "0c74e31",
     "installed_apps": [
       "InvenTree",
       "allauth",
@@ -73,7 +73,7 @@
       "whitenoise.runserver_nostatic"
     ]
   },
-  "total_records": 25481,
+  "total_records": 25483,
   "records": {
     "account.emailaddress": 1,
     "audit.auditlogentry": 4268,
@@ -84,7 +84,7 @@
     "build.buildline": 882,
     "common.customunit": 1,
     "common.inventreecustomuserstatemodel": 4,
-    "common.inventreesetting": 180,
+    "common.inventreesetting": 182,
     "common.inventreeusersetting": 375,
     "common.note": 68,
     "common.notesimage": 2,
